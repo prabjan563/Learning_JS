@@ -1,0 +1,22 @@
+Conditional Statements in JavaScript
+
+1. if Statement
+The if statement executes code when a condition is true.
+
+2. if-else Statement
+The if-else statement executes one block if the condition is true and another if it is false.
+
+3. if-else-if Ladder
+Used when you have multiple conditions.
+
+4. Nested If Statement
+An if statement inside another if statement is called nested if.
+
+5. switch Statement
+The switch statement is useful when you want to compare one value against multiple possible cases.
+
+6. Ternary Operator
+The ternary operator is a shorter alternative to simple if-else statements.
+
+7. Logical Operators
+Logical operators help combine multiple conditions.

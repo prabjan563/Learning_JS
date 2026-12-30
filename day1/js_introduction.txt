@@ -1,0 +1,40 @@
+JavaScript is a programming language primarily used to make websites and web applications interactive.
+- Making buttons work.
+- Creating animations.
+- Handling keyboard inputs.
+- Developing browser games.
+- Creating 2D and 3D games.
+- Communicating with servers
+
+Variables in JavaScript
+JavaScript has three main ways to declare variables.
+- var
+- let
+- const
+
+Data Types in JavaScript
+
+Number ----- let age = 21;
+String ----- let name = "prabjan"
+Boolean ---- let isPlaying = true;
+Undefined -- let x;
+Null ------- let data = null;
+Object ----- let player = {};
+BigInt ----- let x = 123n;
+Symbol ----- let id = Symbol("id")
+
+Operators in JavaScript
+
+Arthmetic Operators = + , - , * , / , % , //
+Increment and Decrement Operators = ++ , --
+Comparision Operators = ==, ===, != , > , < 
+
+Taking User Input
+
+in py:
+    name = input("Your Name: ")
+    print(name)
+
+in js:
+    let name = prompt("Enter your name:")
+    console.log(name)
