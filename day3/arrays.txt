@@ -1,0 +1,22 @@
+What is an Array?
+An array is a datastructure used to store multiple values inside a single variable
+-- Array indexing starts with Zero
+
+ARRAY PROPERTIES 
+
+ push()
+ Pop()
+ unshift() -- adds elements at the begening
+ shift() ---- removes first element
+ includes() -- checks whether an element exists
+ indexof() --- returns the index of the elements
+ sort() ------ sorts array elements
+
+
+ 
+Important Array Methods
+These are particularly useful when developing real-world applications
+
+map() – Creates a new array by transforming elements.
+filter() – Filters elements based on a condition.
+reduce() – Calculates a single accumulated value.
